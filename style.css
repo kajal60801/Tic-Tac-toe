@@ -1,0 +1,91 @@
+body{
+    margin: 0px;
+    padding:0px;
+    background-color: #0d5c63;
+    text-align: center;
+}
+h1{
+    color: aliceblue;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}
+.container{
+    display :flex;
+    justify-content: center;
+    align-items: center;
+    
+
+}
+main{
+    justify-content: center;
+    text-align: center;
+
+}
+.game{
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 8px;
+    width: 90vw;        /* responsive width */
+    max-width: 420px;   /* stops growing too big */
+    margin: 10px auto;
+}
+.box{
+    width: 100%;
+    aspect-ratio: 1/1;   /* keeps square shape */
+    background-color: #78cdd7;
+    border-radius: 18px;
+    color: rgb(109, 22, 22);
+    font-size: 90px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.btn{
+    display: flex;
+    justify-content: center;
+    gap: 30px;  
+    
+}
+
+.reset-btn{
+    font-size: 15px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: aquamarine; 
+}
+.new-btn{
+    font-size: 15px;
+    padding: 10px 20px;
+    border-radius: 10px;
+    background-color: aquamarine; 
+}
+.msg-container{
+    font-size: 54px;
+    font-weight: bold;
+    color: #e07a5f;
+    
+}
+#msg{
+    margin: 0;
+}
+@media (max-width: 480px){
+
+    h1{
+        font-size: 22px;
+    }
+
+    .msg-container{
+        font-size: 28px;
+    }
+
+    .reset-btn,
+    .new-btn{
+        font-size: 13px;
+        padding: 8px 15px;
+    }
+}
+.hide{
+    display: none;
+}
